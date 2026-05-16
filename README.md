@@ -1,6 +1,6 @@
 # 📖 ShinManhwa - Nền Tảng Đọc Truyện Tranh Trực Tuyến
 
-![alt text](client/public/baner-shinManhwa.png)
+![alt text](client/public/image-demo/baner-shinManhwa.png)
 ## 🎯 Giới Thiệu
 
 **ShinManhwa** là một nền tảng đọc truyện tranh (manga/manhwa) hiện đại, được xây dựng với công nghệ web tiên tiến. Website cung cấp trải nghiệm đọc truyện mượt mà, dễ dàng với giao diện thân thiện và nhiều tính năng hữu ích.
@@ -158,11 +158,11 @@ Trang chủ là điểm khởi đầu của người dùng:
 - **Thể Loại Nổi Bật**: Hiển thị các thể loại phổ biến
 - **Truyện Được Xem Nhiều**: Top view comics
 - **Footer**: Thông tin liên hệ, về chúng tôi
-![alt text](<Screenshot 2026-05-16 210854-1.png>)
-![alt text](<Screenshot 2026-05-16 210936-1.png>)
-![alt text](<Screenshot 2026-05-16 210923-1.png>)
-![alt text](<Screenshot 2026-05-16 211039-1.png>)
-![alt text](<Screenshot 2026-05-16 211015-1.png>)
+![alt text](<client/public/image-demo/Screenshot 2026-05-16 210854-1.png>)
+![alt text](<client/public/image-demo/Screenshot 2026-05-16 210936-1.png>)
+![alt text](<client/public/image-demo/Screenshot 2026-05-16 210923-1.png>)
+![alt text](<client/public/image-demo/Screenshot 2026-05-16 211039-1.png>)
+![alt text](<client/public/image-demo/Screenshot 2026-05-16 211015-1.png>)
 
 
 ### 2. 📖 **Trang Thông Tin Truyện** (`/manga/:id`)
@@ -174,8 +174,8 @@ Hiển thị chi tiết của từng bộ truyện:
 - **Xếp Hạng & Bình Luận**: Rating và bình luận từ Disqus
 - **Nút Tương Tác**: Bookmark, Share, Read Now
 - **Truyện Liên Quan**: Gợi ý truyện tương tự
-![alt text](<Screenshot 2026-05-16 211052.png>)
-![alt text](<Screenshot 2026-05-16 211105.png>)
+![alt text](<client/public/image-demo/Screenshot 2026-05-16 211052.png>)
+![alt text](<client/public/image-demo/Screenshot 2026-05-16 211105.png>)
 
 ### 3. 📄 **Trang Đọc Chương** (`/manga/:id/chapter/:chapterId`)
 Trang chính để đọc truyện tranh:
@@ -186,7 +186,7 @@ Trang chính để đọc truyện tranh:
 - **Góp Ý/Báo Lỗi**: Nút liên hệ
 - **Danh Sách Chương**: Sidebar với list các chương khác
 - **Nhận Xét**: Bình luận Disqus phía dưới
-![alt text](<Screenshot 2026-05-16 211116.png>)
+![alt text](<client/public/image-demo/Screenshot 2026-05-16 211116.png>)
 
 ### 4. 🏷️ **Trang Thể Loại** (`/genres`)
 Duyệt truyện theo thể loại:
@@ -194,7 +194,7 @@ Duyệt truyện theo thể loại:
 - **Lưới Truyện**: Hiển thị các truyện theo thể loại được chọn
 - **Bộ Lọc Nâng Cao**: Sắp xếp (mới nhất, phổ biến, rating cao)
 - **Phân Trang**: Chia trang kết quả
-![alt text](<Screenshot 2026-05-16 211227.png>)
+![alt text](<client/public/image-demo/Screenshot 2026-05-16 211227.png>)
 
 ### 5. ⏱️ **Trang Lịch Sử Đọc** (`/reading-history`)
 Xem lịch sử đọc truyện của người dùng:
@@ -204,7 +204,7 @@ Xem lịch sử đọc truyện của người dùng:
 - **Nút Tiếp Tục Đọc**: Nhanh chóng quay lại chương cuối
 - **Xóa Lịch Sử**: Nút để xóa mục hoặc toàn bộ lịch sử
 - **Sắp Xếp/Lọc**: Tùy chọn sắp xếp lạo lịch sử
-![alt text](<Screenshot 2026-05-16 211216.png>)
+![alt text](<client/public/image-demo/Screenshot 2026-05-16 211216.png>)
 ---
 
 ## 📖 Hướng Dẫn API Chính
