@@ -1,0 +1,31 @@
+version: '3.8'
+services:
+  database:
+    image: mysql
+    restart: always
+    environment:
+      - MYSQL_DATABASE=kingofshojo
+      - MYSQL_ROOT_PASSWORD=ky123123
+    ports:
+      - '3307:3306'
+    volumes:
+      - shinManhwa_volume:/var/lib/mysql
+    expose:
+      - 3307
+    # networks: 
+    #   - mynetwork
+  backend:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      - DB_PORT=3306
+      - DB_HOST=database
+      # - DB_HOST=host.docker.internal
+    ports:
+      - 7070:7070
+    depends_on:
+      - database
+volumes:
+  shinManhwa_volume: # docker compose -p kingofshojo up -d

@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", serif;
+  font-style: normal;
+  font-optical-sizing: auto;
+  font-size: 14px;
+  color: #fff;
+  line-height: 1.5;
+}
+
+
+
+@layer components {
+  .container {
+    @apply max-w-[1220px] m-auto px-20
+  }
+
+  .containerContent {
+    @apply max-w-[1220px] m-auto px-15
+  }
+}
+
+input::placeholder {
+  color: #fff;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #8224e3 !important;
+}
+
+.swiper-pagination-bullet {
+  height: 10px !important;
+  width: 10px !important;
+}
+
+.swiper-pagination {
+  text-align: end !important;
+}
+
+.swiper-pagination-bullets.swiper-pagination-horizontal {
+  left: auto !important;
+  right: 30px !important;
+  bottom: 20px !important;
+}
+
+@media screen and (max-width: 768px) {
+  .swiper-pagination-bullets.swiper-pagination-horizontal {
+    display: none !important;
+  }
+
+  .slider {
+    display: none !important;
+  }
+}
+
+.scrollbarCss::-webkit-scrollbar {
+  width: 5px;
+}
+
+.scrollbarCss::-webkit-scrollbar-thumb {
+  background-color: #8224e3;
+}
+
+.truncate-multiline {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+/* :root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+} */

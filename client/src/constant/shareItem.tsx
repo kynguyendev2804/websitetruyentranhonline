@@ -1,0 +1,5 @@
+export const baseUrl = "https://shinmanhwa.com/"
+export const baseUrlNo = "https://shinmanhwa.com"
+export const nameUrl = "shinmanhwa.com"
+export const nameSite = "ShinManhwa"
+export const gmail = "kydtrai11@gmail.com"  
