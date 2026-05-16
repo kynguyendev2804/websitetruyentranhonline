@@ -1,6 +1,6 @@
 # 📖 ShinManhwa - Nền Tảng Đọc Truyện Tranh Trực Tuyến
 
-![alt text](client/public/image-demo/baner-shinManhwa.png)
+![alt text](client/public/baner-shinManhwa.png)
 ## 🎯 Giới Thiệu
 
 **ShinManhwa** là một nền tảng đọc truyện tranh (manga/manhwa) hiện đại, được xây dựng với công nghệ web tiên tiến. Website cung cấp trải nghiệm đọc truyện mượt mà, dễ dàng với giao diện thân thiện và nhiều tính năng hữu ích.
